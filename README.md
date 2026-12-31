@@ -14,7 +14,7 @@ A command-line tool, written in Go, for managing the IBM PowerVM Hardware Manage
 
 ## 📦 Installation
 
-Building from source requires Go 1.27.5 or later:
+Download the binary for your platform from the [releases page](https://github.com/ALutz273/hmc-cli/releases), or build it from source with Go 1.27.5 or later:
 
 ```bash
 # Build ./hmc-cli

@@ -42,7 +42,7 @@ sudo cp hmc-cli /usr/local/bin/
 
 ## Pre-built Binaries
 
-If binaries are available for a version, you can find them on the [releases page](https://github.com/ALutz273/hmc-cli/releases). Choose the file for your platform:
+You can download the binaries from the [releases page](https://github.com/ALutz273/hmc-cli/releases). Choose the file for your platform:
 
 | Platform | File |
 |----------|------|
@@ -52,6 +52,12 @@ If binaries are available for a version, you can find them on the [releases page
 | macOS (Intel) | `hmc-cli-darwin-amd64` |
 | macOS (Apple Silicon) | `hmc-cli-darwin-arm64` |
 | Windows (amd64) | `hmc-cli-windows-amd64.exe` |
+
+To verify the download, also download `SHA256SUMS` to the same directory and run:
+
+```bash
+sha256sum --check --ignore-missing SHA256SUMS
+```
 
 On Linux and macOS, make the file executable and move it to a directory in your PATH:
 

@@ -433,53 +433,34 @@ func BenchmarkFunction(b *testing.B) {
 
 ## Release Process
 
+The workflow `.github/workflows/release.yml` builds the binaries for all platforms and publishes them as a GitHub release.
+
 ### 1. Prepare the Version
 
-```bash
-# Update the VERSION file (used by the Makefile) and CHANGELOG.md
-VERSION=v1.0.0
-echo "$VERSION" > VERSION
+Update the `VERSION` file and add a section for the new version to `CHANGELOG.md`. This section becomes the release notes. Then commit and push the changes.
 
-# Create a tag
-git tag -a $VERSION -m "Release $VERSION"
-git push origin $VERSION
+### 2. Create the Tag
+
+The tag must match the content of the `VERSION` file:
+
+```bash
+VERSION=$(cat VERSION)
+git tag -a "$VERSION" -m "$VERSION"
+git push origin "$VERSION"
 ```
 
-### 2. Build the Binaries
+The workflow starts automatically. It runs the tests, builds the binaries and publishes them together with a `SHA256SUMS` file.
+
+To publish a release for an existing tag, start the workflow manually on GitHub: **Actions** → **Release** → **Run workflow**.
+
+### Building Locally
 
 ```bash
 # All platforms
 make cross-compile
 
 # Or individually
-GOOS=linux GOARCH=ppc64le make build VERSION=$VERSION
-```
-
-### 3. Write the Release Notes
-
-```markdown
-## Version 1.0.0
-
-### Features
-- Feature 1
-- Feature 2
-
-### Bug Fixes
-- Fix 1
-- Fix 2
-
-### Breaking Changes
-- Change 1
-```
-
-### 4. Publish the Binaries
-
-```bash
-# Create a GitHub release
-gh release create $VERSION \
-    build/hmc-cli-* \
-    --title "Release $VERSION" \
-    --notes-file RELEASE_NOTES.md
+GOOS=linux GOARCH=ppc64le make build
 ```
 
 ## Continuous Integration
@@ -496,8 +477,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-go@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
         with:
           go-version: '1.27.5'
       

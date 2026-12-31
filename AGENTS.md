@@ -13,7 +13,7 @@ make build          # builds ./hmc-cli with version ldflags
 make test           # go test ./... -v -cover
 make lint           # go vet ./... + gofmt check (fails if unformatted)
 make fmt            # gofmt in-place
-make cross-compile  # builds for linux (amd64, ppc64le, arm64), darwin (amd64, arm64), windows (amd64)
+make cross-compile  # builds for linux (amd64, ppc64le, arm64), aix (ppc64), darwin (amd64, arm64), windows (amd64)
 make demo           # smoke test via hmcs.json (requires .env)
 
 # Run a single test:

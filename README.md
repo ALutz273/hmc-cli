@@ -2,12 +2,12 @@
 
 A command-line tool, written in Go, for managing the IBM PowerVM Hardware Management Console (HMC) via its REST API.
 
-**Status:** v0.1.0
+**Status:** v0.1.1
 
 ## ✨ Features
 
 - ✅ **Single binary** - No `curl`, `jq` or other external tools required
-- ✅ **Cross-platform** - Linux (amd64, arm64, ppc64le), macOS, Windows
+- ✅ **Cross-platform** - Linux (amd64, arm64, ppc64le), AIX (ppc64), macOS, Windows
 - ✅ **Multiple HMCs** - Query several HMCs with one command
 - ✅ **Table or JSON output** - Readable in the terminal, easy to process in scripts
 - ✅ **Environment variables** - Flexible configuration

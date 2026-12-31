@@ -26,7 +26,7 @@ The HMC CLI Tool provides a unified interface for:
 ## Key Features
 
 - ✅ **Single Binary**: No external dependencies required
-- ✅ **Cross-Platform**: Linux, macOS, Windows
+- ✅ **Cross-Platform**: Linux, AIX, macOS, Windows
 - ✅ **Type-Safe**: Structured JSON processing
 - ✅ **Environment Variables**: Flexible configuration
 - ✅ **Easy Migration**: Replaces the original Bash scripts

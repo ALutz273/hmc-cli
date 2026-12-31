@@ -49,6 +49,7 @@ You can download the binaries from the [releases page](https://github.com/ALutz2
 | Linux (amd64) | `hmc-cli-linux-amd64` |
 | Linux (arm64) | `hmc-cli-linux-arm64` |
 | Linux (ppc64le - IBM Power) | `hmc-cli-linux-ppc64le` |
+| AIX (ppc64, POWER8 or later) | `hmc-cli-aix-ppc64` |
 | macOS (Intel) | `hmc-cli-darwin-amd64` |
 | macOS (Apple Silicon) | `hmc-cli-darwin-arm64` |
 | Windows (amd64) | `hmc-cli-windows-amd64.exe` |
@@ -59,7 +60,7 @@ To verify the download, also download `SHA256SUMS` to the same directory and run
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-On Linux and macOS, make the file executable and move it to a directory in your PATH:
+On Linux, AIX and macOS, make the file executable and move it to a directory in your PATH:
 
 ```bash
 chmod +x hmc-cli-linux-amd64
@@ -80,6 +81,7 @@ This creates the binaries in the `build/` directory:
 - `hmc-cli-linux-amd64`
 - `hmc-cli-linux-ppc64le`
 - `hmc-cli-linux-arm64`
+- `hmc-cli-aix-ppc64`
 - `hmc-cli-darwin-amd64`
 - `hmc-cli-darwin-arm64`
 - `hmc-cli-windows-amd64.exe`

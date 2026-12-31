@@ -1,0 +1,4 @@
+[
+  { "host": "hmc1.example.com", "user": "your-username", "password": "your-password" },
+  { "host": "hmc2.example.com", "user": "your-username", "password": "your-password" }
+]

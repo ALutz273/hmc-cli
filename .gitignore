@@ -1,0 +1,98 @@
+# --- Build artifacts ---
+/hmc-cli
+/hmc-cli-*
+/build/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+
+# --- Go ---
+/vendor/
+go.work
+go.work.sum
+*.test
+*.out
+*.prof
+coverage.*
+*.sum.bak
+__debug_bin*
+
+# --- Environment, credentials, keys ---
+.env*
+!.env.example
+.hmc-token
+.hmc-credentials*
+credentials.json
+secrets.json
+vault.json
+.git-credentials
+cookies.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*_rsa
+*_dsa
+*_ecdsa
+*_ed25519
+
+# --- HMC data and local configuration ---
+hmc.json
+hmcs.json
+managed-systems.txt
+lpars.txt
+inventory-*.txt
+profile-*.json
+profile-*.xml
+local.config
+*.local
+test-data/
+testdata/local/
+
+# --- Legacy reference material (local only) ---
+old-api-examples/
+ansible-power-hmc/
+
+# --- AI tools ---
+.aider*
+.claude/settings.local.json
+CLAUDE.local.md
+SKILL.md
+
+# --- IDE, editor, OS ---
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# --- Logs, temporary files, backups ---
+*.log
+*.log.*
+logs/
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
+*.backup
+backup/
+backups/
+*.tar.gz
+*.zip
+*.7z
+
+# --- Documentation build ---
+docs/_build/
+docs/.doctrees/
